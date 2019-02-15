@@ -1,4 +1,4 @@
-Welcome to the lostpet wiki!
+Welcome to the lostpet wiki!  
 [About development](#about-lostpet)
 # About Lostpet
 ### Vision

@@ -1,1 +1,1 @@
-www.lostpet.pl
+http://lostpet.pl
